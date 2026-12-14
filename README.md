@@ -12,7 +12,7 @@ Unlike conventional placement portals that primarily display recruitment drives 
 
 **Live Website:** https://hirepath-frontend.vercel.app
 
-**GitHub Repository:** https://github.com/sreenidhithota12-dotcom/HirePath-MERN
+**GitHub Repository:**[https://github.com/srijay-095/HirePath-MERN]
 
 ---
 
